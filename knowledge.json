@@ -1,0 +1,47 @@
+[
+  {
+    "id": "brief-001",
+    "source": "historical_brief",
+    "title": "Premium outdoor apparel: weekly manager brief",
+    "text": "Demand for lightweight waterproof jackets increased this week as wet-weather searches rose. The largest opportunity is mid-layer insulation in sizes XS and XXL, where availability is inconsistent. Competitor Northstar lowered prices on three shell jackets by about 8 percent, while Summit & Co kept prices stable. Recommended action: review shell pricing and replenish missing mid-layer sizes before the weekend.",
+    "manager": "outdoor",
+    "kind": "brief",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "search-001",
+    "source": "in_app_search_analytics",
+    "title": "Search demand and zero-result terms",
+    "text": "Top search terms this week were waterproof jacket, hiking fleece, trail trousers, and insulated bottle. Searches for waterproof jacket grew 24 percent week over week. The highest-volume zero-result query was wide-fit waterproof trousers, with 186 searches. Other zero-result queries included junior rain mittens and lightweight gaiters.",
+    "manager": "outdoor",
+    "kind": "search_analytics",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "comp-001",
+    "source": "competitor_feed",
+    "title": "Competitor pricing: shells and fleece",
+    "text": "Northstar reduced the Alpine Shell jacket from £125 to £115 and the Ridge Shell from £99 to £91. Summit & Co added a 15 percent promotion on selected hiking fleece. No material price changes were observed for trail trousers. Prices were captured from public product listings on 2026-12-02.",
+    "manager": "outdoor",
+    "kind": "competitor",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "trade-001",
+    "source": "trading_warehouse",
+    "title": "Trading and stock snapshot",
+    "text": "Waterproof jackets delivered 18 percent more revenue than the prior week with a 42 percent gross margin. Mid-layer fleece revenue was flat, but sizes XS and XXL were out of stock in two popular styles. Returns for shell jackets were 7 percent, mainly linked to fit. Insulated bottles had stable sales and low stock cover.",
+    "manager": "outdoor",
+    "kind": "trading",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "brief-002",
+    "source": "historical_brief",
+    "title": "Homewares manager notes",
+    "text": "Searches for ceramic table lamps rose following a home refresh campaign. Shoppers frequently asked for lamps under £60 and for matching pairs. The current catalogue has limited colour choices. Review assortment coverage and compare the entry price point with competitor offers.",
+    "manager": "homewares",
+    "kind": "brief",
+    "date": "2026-11-29"
+  }
+]
